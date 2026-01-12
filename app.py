@@ -74,7 +74,7 @@ with st.container():
         unsafe_allow_html=True
     )
     city = st.selectbox(
-        "",
+        "Select Your City",
         options=[c.title() for c in city_coords.keys()],
         label_visibility="collapsed",
         key="city_select"
